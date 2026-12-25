@@ -12,6 +12,7 @@ export default function Contact() {
   const [v, setV] = useState(empty);
   const [err, setErr] = useState({});
   const [status, setStatus] = useState('');
+  const [failureMessage, setFailureMessage] = useState('');
   const mailto = `mailto:${site.contactEmail}?subject=${encodeURIComponent(v.subject)}&body=${encodeURIComponent(v.message)}`;
 
   const send = async (e) => {
@@ -22,17 +23,26 @@ export default function Contact() {
     if (bad) return document.getElementById(bad).focus();
     if (import.meta.env.VITE_SINGLE) return setStatus('preview');
     setStatus('sending');
+    setFailureMessage('');
     try {
-      // FormSubmit forwards the message to contactEmail. The first one asks the owner to activate.
       const res = await fetch(`https://formsubmit.co/ajax/${site.contactEmail}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...v, _subject: `Portfolio contact: ${v.subject}` }),
+        body: JSON.stringify({ ...v, _subject: `Portfolio contact: ${v.subject}`, _replyto: v.email }),
       });
-      const data = await res.json();
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message);
+      let data;
+      try {
+        data = await res.json();
+      } catch {
+        data = null;
+      }
+      if (!res.ok || String(data?.success).toLowerCase() !== 'true') {
+        throw new Error(data?.message || `Message could not be sent (HTTP ${res.status}).`);
+      }
       setV(empty);
+      setErr({});
       setStatus('sent');
-    } catch {
+    } catch (error) {
+      setFailureMessage(error instanceof Error ? error.message : 'An unexpected error prevented the message from being sent.');
       setStatus('failed');
     }
   };
@@ -49,8 +59,12 @@ export default function Contact() {
               <div key={k}>
                 <label htmlFor={k} className="mb-1 block text-sm font-semibold">{labels[k]}</label>
                 <Tag id={k} type={k === 'email' ? 'email' : undefined} rows={k === 'message' ? 5 : undefined} autoComplete={k === 'name' || k === 'email' ? k : 'off'}
-                  value={v[k]} aria-invalid={!!err[k]} aria-describedby={err[k] ? `${k}-error` : undefined}
-                  onChange={(e) => { setV({ ...v, [k]: e.target.value }); if (err[k]) setErr({ ...err, [k]: check(k, e.target.value) }); }}
+                  value={v[k]} disabled={status === 'sending'} aria-invalid={!!err[k]} aria-describedby={err[k] ? `${k}-error` : undefined}
+                  onChange={(e) => {
+                    setV({ ...v, [k]: e.target.value });
+                    if (err[k]) setErr({ ...err, [k]: check(k, e.target.value) });
+                    if (status !== 'sending') setStatus('');
+                  }}
                   onBlur={() => v[k] && setErr({ ...err, [k]: check(k, v[k]) })}
                   className="w-full rounded-md border border-ink/30 bg-paper px-3 py-2" />
                 {err[k] && <p id={`${k}-error`} className="mt-1 text-sm font-semibold">⚠ {err[k]}</p>}
@@ -60,7 +74,7 @@ export default function Contact() {
           <button type="submit" disabled={status === 'sending'} className="rounded-md bg-gold px-6 py-3 font-semibold text-navy">{status === 'sending' ? 'Sending…' : 'Send message'}</button>
           <p role="status">
             {status === 'sent' && 'Message sent. The reply will come to your email address.'}
-            {status === 'failed' && <>Your message wasn’t sent. It is still in the form, so try again or <a href={mailto} className="underline">send it by email</a>.</>}
+            {status === 'failed' && <>Your message wasn’t sent: {failureMessage} Your details are still in the form. Try again or <a href={mailto} className="underline">send it by email</a>.</>}
             {status === 'preview' && <>This preview can’t send messages. <a href={mailto} className="underline">Send it by email</a> instead.</>}
           </p>
         </form>
