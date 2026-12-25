@@ -3,21 +3,34 @@
 @tailwind utilities;
 
 /* Solid colours only. Channels are RGB so Tailwind opacity works. */
-:root { --paper: 247 243 234; --ink: 20 33 61; --card: 255 255 255; --forest: 47 93 80; }
+:root {
+  --paper: 247 243 234;
+  --ink: 20 33 61;
+  --card: 255 255 255;
+  --forest: 47 93 80;
+  --circuit-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23D99A2B' stroke-opacity='.22'%3E%3Cpath d='M0 30h40l20 20h60M30 120V80l20-20M90 0v30L70 50'/%3E%3Ccircle cx='50' cy='60' r='3'/%3E%3Ccircle cx='70' cy='50' r='3'/%3E%3C/svg%3E");
+}
 .dark { --paper: 23 26 33; --ink: 247 243 234; --card: 27 40 68; --forest: 122 178 160; }
 /* Alternate navy sections */
 .section-navy { --paper: 20 33 61; --ink: 247 243 234; --card: 29 46 82; --forest: 122 178 160; }
 
 body {
   @apply bg-paper text-ink font-body antialiased;
-  /* paper grain */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");
+  background-image:
+    var(--circuit-pattern),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");
+  background-repeat: repeat, repeat;
+  background-size: 180px 180px, 160px 160px;
 }
 h1, h2, h3 { @apply font-display; text-wrap: balance; }
 :focus-visible { outline: 3px solid #D99A2B; outline-offset: 3px; }
 
-/* faint solid-line circuit pattern for the hero */
-.circuit { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23D99A2B' stroke-opacity='.22'%3E%3Cpath d='M0 30h40l20 20h60M30 120V80l20-20M90 0v30L70 50'/%3E%3Ccircle cx='50' cy='60' r='3'/%3E%3Ccircle cx='70' cy='50' r='3'/%3E%3C/svg%3E"); }
+/* Keep the circuit motif off navy bands so their blue stays clean. */
+.circuit, section:not(.section-navy) {
+  background-image: var(--circuit-pattern);
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
 
 /* hide the native cursor only while the custom one is running */
 .has-cursor, .has-cursor a, .has-cursor button { cursor: none; }

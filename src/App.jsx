@@ -14,7 +14,17 @@ import ComingSoon from './pages/ComingSoon.jsx';
 
 export default function App() {
   const location = useLocation();
-  useEffect(() => { window.scrollTo(0, 0); }, [location.pathname]);
+  useEffect(() => {
+    if (location.hash) {
+      const timer = window.setTimeout(() => {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        target?.scrollIntoView({ behavior: 'smooth' });
+      }, 300);
+      return () => window.clearTimeout(timer);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [location.pathname, location.hash]);
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:bg-gold focus:px-4 focus:py-2 focus:text-navy">Skip to content</a>
@@ -22,7 +32,7 @@ export default function App() {
       <ScrollExtras />
       <Navbar />
       <AnimatePresence mode="wait">
-        <motion.main id="main" key={location.pathname} className="min-h-[70vh]"
+        <motion.main id="main" key={location.pathname} className="min-h-[70vh] md:pl-64"
           initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }}>
           <Routes location={location}>
             <Route path="/" element={<Profile />} />
@@ -34,7 +44,7 @@ export default function App() {
           </Routes>
         </motion.main>
       </AnimatePresence>
-      <Footer />
+      <div className="md:pl-64"><Footer /></div>
     </>
   );
 }

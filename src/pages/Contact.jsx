@@ -64,7 +64,7 @@ export default function Contact() {
             {status === 'preview' && <>This preview can’t send messages. <a href={mailto} className="underline">Send it by email</a> instead.</>}
           </p>
         </form>
-        <QRCard />
+        <QRCard downloadDesktopOnly />
       </div>
     </Section>
   );

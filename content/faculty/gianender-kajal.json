@@ -2,12 +2,13 @@
   "slug": "gianender-kajal",
   "sample": false,
   "name": "Dr. Gianender Kajal",
-  "qualifications": "Ph.D., M.E. (Production & Industrial Engineering)",
-  "designation": "Assistant Professor",
+  "qualifications": "Ph.D., M.E. (Production & Industrial Engineering, Thapar University, Patiala)",
+  "designation": "Assistant Professor | Manav Rachna University, Faridabad",
   "departmentId": "robotics-ai",
   "photo": "images/faculty/gianender-kajal.jpg",
   "email": "gianender@mru.edu.in",
-  "bio": "Mechanical Engineering academician and researcher with 14+ years of experience in teaching, research, higher education and academic administration. Expertise in advanced manufacturing, materials processing, thermal engineering, mechatronics and interdisciplinary engineering. Research interests encompass incremental sheet metal forming, welding technology, materials characterisation, surface engineering, robotics, artificial intelligence and smart manufacturing, with contributions to research publications, patents, student mentoring and academic development.",
+  "alternateEmail": "kajal2321@gmail.com",
+  "bio": "Mechanical Engineering academician and researcher with 15+ dedicated years in academia and industry, including teaching, research, higher education and academic administration. Expertise in advanced manufacturing, materials processing, thermal engineering, mechatronics and interdisciplinary engineering. Research interests encompass incremental sheet metal forming, welding technology, materials characterisation, surface engineering, robotics, artificial intelligence and smart manufacturing, with contributions to research publications, patents, student mentoring and academic development.",
   "links": {
     "LinkedIn": "https://www.linkedin.com/in/dr-gianender-kajal-ab244369/",
     "University Profile": "https://manavrachna.edu.in/mru/academics/teaching-faculty/gianender-kajal",
@@ -15,7 +16,8 @@
     "Scopus": "https://www.scopus.com/authid/detail.uri?authorId=57208641946",
     "ORCID": "https://orcid.org/0000-0002-9666-7066",
     "ResearchGate": "https://www.researchgate.net/profile/Gianender-Kajal",
-    "VIDWAN": "https://vidwan.inflibnet.ac.in/profile/272727"
+    "VIDWAN": "https://vidwan.inflibnet.ac.in/profile/272727",
+    "Shodhganga": "https://shodhganga.inflibnet.ac.in/handle/10603/681390"
   },
   "researchInterests": [
     "Advanced Manufacturing & Materials Processing",
@@ -59,7 +61,7 @@
       "grade": "8 CGPA"
     },
     {
-      "degree": "M. Engineering, Mechanical, Production & Industrial Engineering",
+      "degree": "M. Engineering, Production & Industrial Engineering",
       "institution": "Thapar University, Patiala",
       "year": 2013,
       "grade": "9.4 CPI"
@@ -363,6 +365,11 @@
     "Certified Membership of Centre for Education Growth and Research (CEGR), New Delhi and American Society of Mechanical Engineers (ASME).",
     "Professional Membership: Associate Member, The Institution of Engineers (India) (IEI), Mechanical Engineering Division (March 2026)."
   ],
+  "membershipBadges": [
+    "CEGR Member",
+    "ASME Member",
+    "Associate Member, IEI"
+  ],
   "recognitions": [
     "Certification of appreciation for continued and irrevocable support over the past 10 years towards the growth of Manav Rachna University, on 01st January, 2024.",
     "Certification of appreciation for the invaluable contribution in progress and success of Manav Rachna University, on 12th Oct.,2022",
@@ -525,8 +532,8 @@
     "NBA Accreditation & OBE: Coordination of NBA accreditation activities and implementation of Outcome-Based Education (OBE) in Mechanical Engineering.",
     "NAAC & Quality Assurance: Member of NAAC Criterion 7, contributing to institutional quality assurance and accreditation initiatives.",
     "Academic Governance: Member, Board of Studies, Department of Mechanical Engineering; contribution to curriculum development and academic planning.",
-    "Admissions Leadership: Admission Sector Head, Department of Robotics & Artificial Intelligence (R&AI).",
-    "Student Mentorship: Mentor for B.Tech. Mechanical Engineering – Smart Manufacturing & Automation (2023–27) and B.Tech. Robotics & Artificial Intelligence (2025–29).",
+    "Admissions Leadership: Admission Sector Head, Department of Interdisciplinary Engineering (R&AI).",
+    "Student Mentorship: Mentor for B.Tech. Mechanical Engineering – Smart Manufacturing & Automation and B.Tech. Robotics & Artificial Intelligence.",
     "Centre of Excellence Coordination: Coordination of Daikin Centre of Excellence in collaboration with Daikin.",
     "Industry–Academia Coordination: Coordinator for Trans Neuron Technologies Ltd. – Industrial Automation Certification Programme.",
     "Curriculum & Programme Development: Academic planning and curriculum development in Mechanical Engineering, Robotics and Artificial Intelligence.",

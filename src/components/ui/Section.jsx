@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
 
 /** Page band. Set navy to alternate with ivory. */
-export function Section({ navy, className = '', children }) {
+export function Section({ id, navy, className = '', children }) {
   return (
-    <section className={`${navy ? 'section-navy bg-paper text-ink' : ''} py-16 md:py-24 ${className}`}>
+    <section id={id} className={`${navy ? 'section-navy bg-paper text-ink' : ''} py-16 md:py-24 ${className}`}>
       <div className="mx-auto max-w-6xl px-5">{children}</div>
     </section>
   );

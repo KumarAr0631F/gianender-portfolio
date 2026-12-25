@@ -21,6 +21,13 @@ export default function Footer() {
             <a href="/" className="text-xs text-ivory/75 transition-colors hover:text-gold">About</a>
             <a href="/#Publications" className="text-xs text-ivory/75 transition-colors hover:text-gold">Publications</a>
             <a href="/#Patents" className="text-xs text-ivory/75 transition-colors hover:text-gold">Patents</a>
+            <a
+              href={`${import.meta.env.BASE_URL}dr-gianender-kajal-academic-cv.docx`}
+              download="Dr-Gianender-Kajal-Academic-CV.docx"
+              className="text-xs text-ivory/75 transition-colors hover:text-gold"
+            >
+              Download CV
+            </a>
           </nav>
           <p className="mt-5 text-[10px] leading-relaxed text-ivory/45 md:mt-4">
             © {new Date().getFullYear()} {faculty.name}. All Rights Reserved.
