@@ -1,0 +1,575 @@
+{
+  "slug": "gianender-kajal",
+  "sample": false,
+  "name": "Dr. Gianender Kajal",
+  "qualifications": "Ph.D., M.E. (Production & Industrial Engineering)",
+  "designation": "Assistant Professor",
+  "departmentId": "robotics-ai",
+  "photo": "images/faculty/gianender-kajal.jpg",
+  "email": "gianender@mru.edu.in",
+  "bio": "Mechanical Engineering academician and researcher with 14+ years of experience in teaching, research, higher education and academic administration. Expertise in advanced manufacturing, materials processing, thermal engineering, mechatronics and interdisciplinary engineering. Research interests encompass incremental sheet metal forming, welding technology, materials characterisation, surface engineering, robotics, artificial intelligence and smart manufacturing, with contributions to research publications, patents, student mentoring and academic development.",
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/dr-gianender-kajal-ab244369/",
+    "Google Scholar": "https://scholar.google.com/citations?hl=en&user=uJJ7xloAAAAJ",
+    "Scopus": "https://www.scopus.com/authid/detail.uri?authorId=57208641946",
+    "ORCID": "https://orcid.org/0000-0002-9666-7066",
+    "ResearchGate": "https://www.researchgate.net/profile/Gianender-Kajal",
+    "VIDWAN": "https://vidwan.inflibnet.ac.in/profile/272727"
+  },
+  "researchInterests": [
+    "Advanced Manufacturing & Materials Processing",
+    "Incremental Sheet Metal Forming",
+    "Welding Technology",
+    "Materials Characterisation & Surface Engineering",
+    "Mechatronics & Automation",
+    "Robotics & Artificial Intelligence",
+    "Industry 4.0 & Smart Manufacturing",
+    "Refrigeration & Air Conditioning (RAC)",
+    "Thermal & Energy Systems",
+    "Interdisciplinary Engineering & Emerging Technologies"
+  ],
+  "experience": [
+    {
+      "role": "Assistant Professor – Department of Mechanical Engineering",
+      "organisation": "Manav Rachna University, Faridabad",
+      "period": "July 01, 2013 – till date"
+    },
+    {
+      "role": "DRDO Sponsored Project Assistantship",
+      "organisation": "Thapar University, Patiala",
+      "period": "Aug. 2012 – July, 2013"
+    },
+    {
+      "role": "Teaching Assistant – Department of Mechanical Engineering",
+      "organisation": "Thapar University, Patiala",
+      "period": "August 01, 2011 – May 31, 2012"
+    },
+    {
+      "role": "Graduate Engineer (G.E.)",
+      "organisation": "Jay Ushin Ltd. Manesar",
+      "period": "September 08, 2009 – September 11, 2010"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ph.D",
+      "institution": "MRU, Faridabad",
+      "year": 2024,
+      "grade": "8 CGPA"
+    },
+    {
+      "degree": "M. Engineering, Mechanical, Production & Industrial Engineering",
+      "institution": "Thapar University, Patiala",
+      "year": 2013,
+      "grade": "9.4 CPI"
+    },
+    {
+      "degree": "B.Tech., Mechanical (Kurukshetra University)",
+      "institution": "N.C. College of Engineering, Israna (Panipat)",
+      "year": 2009,
+      "grade": "75.0%"
+    },
+    {
+      "degree": "Diploma (S.B.T.E. Chandigarh)",
+      "institution": "Govt. Polytechnic Ambala City",
+      "year": 2006,
+      "grade": ""
+    },
+    {
+      "degree": "X (H.B.S.E.)",
+      "institution": "Arya Sr. Sec. School, Gharaunda (Karnal)",
+      "year": 2003,
+      "grade": ""
+    }
+  ],
+  "publications": [
+    {
+      "type": "Journal",
+      "authors": "Morampudi, P., Somayajula, V. S. P., Panthangi, R. K., Harak, S. S., Kajal, G., Srikar, G., & Kolhe, A. M.",
+      "year": 2026,
+      "title": "Microstructural and tribological analysis of T4-treated Al6061-ZrB₂ composites fabricated by stir casting",
+      "venue": "Archives of Metallurgy and Materials, 71(1), 33–40.",
+      "doi": "10.24425/amm.2026.157767"
+    },
+    {
+      "type": "Journal",
+      "authors": "Malik, P., Kajal, G., Mehta, J., Mahendru, P., & Singh, J.",
+      "year": 2026,
+      "title": "Comparative investigation of self-cleaning efficiency and wash stability of TiO₂ photocatalytic nanocoated banana and bamboo fabrics",
+      "venue": "Interactions, 247(1), Article 366.",
+      "doi": "10.1007/s10751-026-02718-0"
+    },
+    {
+      "type": "Journal",
+      "authors": "Mahendru, P., Mouria, P. K., Kajal, G., Mehdi, H., & Sharma, J. P.",
+      "year": 2026,
+      "title": "Mechanical and corrosion behavior of SS316L coated with non-equiatomic high entropy alloys",
+      "venue": "Journal of The Institution of Engineers (India): Series C.",
+      "doi": "10.1007/s40032-026-01427-5"
+    },
+    {
+      "type": "Journal",
+      "authors": "Mahendru, P., Bhat, I. K., Mishra, S., Kajal, G., & Bhardwaj, P.",
+      "year": 2026,
+      "title": "Multi-criteria decision making for selecting optimal composition under erosive environment using entropy–TOPSIS approach",
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering.",
+      "doi": "10.1177/09544089261480178"
+    },
+    {
+      "type": "Journal",
+      "authors": "Morampudi, P., Somayajula, V. S. P., Kallepalli, S. K., Bhemuni, V. P., Panthangi, R. K., Kajal, G., & Sridhar Babu, B.",
+      "year": 2026,
+      "title": "Comparative analysis of mechanical and tribological properties of hot pressed and heat-treated aluminium–ZrB₂ nanocomposites",
+      "venue": "Industrial Lubrication and Tribology.",
+      "doi": "10.1108/ILT-11-2025-0515"
+    },
+    {
+      "type": "Conference",
+      "authors": "Kajal, G., Matharou, G. S., Mahendru, P., Bhuyan, B. K., & Malik, P.",
+      "year": 2026,
+      "title": "Optimization of process parameters in single point incremental forming of Ti-6Al-4V alloy using the Taguchi approach",
+      "venue": "Journal of Physics: Conference Series, 3196(1), 012015.",
+      "doi": "10.1088/1742-6596/3196/1/012015"
+    },
+    {
+      "type": "Conference",
+      "authors": "Manshahia, M., Sahni, S., Malik, P., & Kajal, G.",
+      "year": 2026,
+      "title": "A study on sustainable Eri silk woven textiles for home furnishings",
+      "venue": "Journal of Physics: Conference Series, 3352, 012018.",
+      "doi": "10.1088/1742-6596/3352/1/012018"
+    },
+    {
+      "type": "Book chapter",
+      "authors": "Singh, S., Thakur, N., Khatri, G., Gupta, M., Kajal, G., & Gupta, S.",
+      "year": 2026,
+      "title": "Assistive technologies for visually impaired using Arduino: A conceptual study",
+      "venue": "In Progressive Computational Intelligence, Information Technology, and Networking. CRC Press.",
+      "doi": "10.1201/9781042004607-84"
+    },
+    {
+      "type": "Journal",
+      "authors": "Malik, P., Kajal, G., Sharma, D., & Jajpura, L.",
+      "year": 2025,
+      "title": "Characterization and performance analysis of TiO₂ nano-sol coatings on bamboo fabrics for enhanced photocatalytic stain removal",
+      "venue": "Advances in Materials and Processing Technologies, 1–12.",
+      "doi": "10.1080/2374068X.2025.2546431"
+    },
+    {
+      "type": "Journal",
+      "authors": "Kajal, G., Tyagi, M. R., & Kumar, G.",
+      "year": 2025,
+      "title": "Characterisation of forming force, wall thickness and residual stresses in Ti-6Al-4V alloy through incremental sheet metal forming",
+      "venue": "Advances in Materials and Processing Technologies, 1–20.",
+      "doi": "10.1080/2374068X.2025.2530982"
+    },
+    {
+      "type": "Journal",
+      "authors": "Kajal, G., Tyagi, M. R., & Kumar, G.",
+      "year": 2024,
+      "title": "Finite element analysis and experimental investigation in incremental sheet metal forming of composite matrix of Grade-V titanium",
+      "venue": "International Journal on Interactive Design and Manufacturing.",
+      "doi": "10.1007/s12008-024-01992-y"
+    },
+    {
+      "type": "Conference",
+      "authors": "Kajal, G., Tyagi, M. R., & Kumar, G.",
+      "year": 2023,
+      "title": "A review on the effect of residual stresses in incremental sheet metal forming used in automotive and medical sectors",
+      "venue": "Materials Today: Proceedings, 78(Part 3), 524–534.",
+      "doi": "10.1016/j.matpr.2022.11.235"
+    },
+    {
+      "type": "Conference",
+      "authors": "Kajal, G., Ajit, Lamba, R., Garg, H., & Malik, P.",
+      "year": 2023,
+      "title": "An experimental investigation of gas tungsten arc welding aspects on stainless steel (SS304) using Taguchi method",
+      "venue": "Materials Today: Proceedings.",
+      "doi": "10.1016/j.matpr.2023.07.072"
+    },
+    {
+      "type": "Conference",
+      "authors": "Ajit, Kajal, G., & Malik, P.",
+      "year": 2023,
+      "title": "Thermophysical properties analysis of Al₂O₃, MgO and GO nanofluids with water for solar still",
+      "venue": "Materials Today: Proceedings.",
+      "doi": "10.1016/j.matpr.2023.06.383"
+    },
+    {
+      "type": "Book chapter",
+      "authors": "Kajal, G., Tyagi, M. R., & Kumar, G.",
+      "year": 2023,
+      "title": "Finite element analysis of residual stresses during incremental sheet forming of Ti-6Al-4V alloys using different tool path profiles",
+      "venue": "In R. Sharma, R. Kannojiya, N. Garg, & S. S. Gautam (Eds.), Advances in Engineering Design (pp. 493–506). Springer.",
+      "doi": "10.1007/978-981-99-3033-3_42"
+    },
+    {
+      "type": "Book chapter",
+      "authors": "Guar, K., Sahil, Ajit, & Kajal, G.",
+      "year": 2022,
+      "title": "Productivity analysis of pyramid solar still using phase change material and hybrid nanofluid",
+      "venue": "In Recent Advances of Mechanical Engineering (pp. 621–634). Springer.",
+      "doi": "10.1007/978-981-99-1894-2_53"
+    },
+    {
+      "type": "Book chapter",
+      "authors": "Garg, H., Sehgal, K., Lamba, R., & Kajal, G.",
+      "year": 2019,
+      "title": "A systematic review: Effect of TIG and A-TIG welding on austenitic stainless steel",
+      "venue": "In Advances in Industrial and Production Engineering (pp. 375–385). Springer.",
+      "doi": "10.1007/978-981-13-6412-9_36"
+    },
+    {
+      "type": "Journal",
+      "authors": "Singh, J., Tyagi, M. R., Ajit, Kajal, G., & Yadav, R.",
+      "year": 2018,
+      "title": "Design and manufacturing of a holding fixture to test the tensile strength of a flat specimen",
+      "venue": "International Journal of Applied Engineering Research.",
+      "doi": ""
+    },
+    {
+      "type": "Journal",
+      "authors": "Singh, N., & Kajal, G.",
+      "year": 2012,
+      "title": "USM for hard or brittle material and effect of process parameters on MRR or surface roughness: A review",
+      "venue": "International Journal of Applied Engineering Research, 7(11), 1642–1647.",
+      "doi": ""
+    }
+  ],
+  "patents": [
+    {
+      "title": "Solar Powered Sea Water Desalination Apparatus",
+      "details": [
+        "Patent Application No. 374692-001",
+        "Patent Granted No. 208972",
+        "Date of Publication: 20.01.2023"
+      ]
+    },
+    {
+      "title": "A Smart Mechanical-Electronic Interface for Real-Time Monitoring and Control in Manufacturing Processes",
+      "details": [
+        "Patent Application No. 202411016259 A",
+        "Date of Publication: 05.04.2024"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Based Humanoid Robot for Security",
+      "details": [
+        "Patent Application No. 415504-001",
+        "Journal No. 24/2024",
+        "Date of Publication: 14.06.2024"
+      ]
+    },
+    {
+      "title": "Sports Trauma Detection and Response System",
+      "details": [
+        "Patent Application No. 202511068404 A",
+        "Date of Publication: 08.08.2025"
+      ]
+    },
+    {
+      "title": "Method for AI-optimized energy harvesting and storage in smartindustrial environment",
+      "details": [
+        "Patent Application No. 202511035507 A",
+        "Date of Publication: 11.04.2025"
+      ]
+    },
+    {
+      "title": "MOISTURE DETECTION APPARATUS FOR USE WITH CONCRETE",
+      "details": [
+        "Patent Application No. 6446198",
+        "Date of Publication: 02.06.2025"
+      ]
+    },
+    {
+      "title": "Sustainable Air Conditioning System",
+      "details": [
+        "Patent Application No. 202511100817A",
+        "Date of Publication: 17.10.2025"
+      ]
+    },
+    {
+      "title": "Robotic Quality Inspection System for Precision Manufacturing",
+      "details": [
+        "Patent Application No. 202511115559",
+        "Date of Publication: 09.01.2026"
+      ]
+    },
+    {
+      "title": "Robotic Packaging and Sorting System for Logistics Chains",
+      "details": [
+        "Patent Application No. 202511115555",
+        "Date of Publication: 09.01.2026"
+      ]
+    },
+    {
+      "title": "Solar-Assisted Anti-Frost Evaporator System",
+      "details": [
+        "Patent Application No. 202611049876",
+        "Date of Publication: 29.05.2026"
+      ]
+    },
+    {
+      "title": "Heat-Exchanger Coating System",
+      "details": [
+        "Patent Application No. 202611049874",
+        "Date of Publication: 29.05.2026"
+      ]
+    },
+    {
+      "title": "Solar-Assisted Exhaust Heat Recovery Unit",
+      "details": [
+        "Patent Application No. 202611049877",
+        "Date of Publication: 29.05.2026"
+      ]
+    },
+    {
+      "title": "Solar-Responsive Composite Duct System",
+      "details": [
+        "Patent Application No. 202611049882",
+        "Date of Publication: 29.05.2026"
+      ]
+    }
+  ],
+  "awards": [
+    "Awarded as “Karmsu Kaushlam” Manav Rachna Excellence awards 2023 for outstanding accomplishments, perseverance, meritorious service and contribution towards the growth and achievement of Manav Rachna.",
+    "Best paper awarded for the paper titled \"A systematic Review on Applications of 3D Food Printing\" presented in International Conference ICRACI-4.0 organized at Manav Rachna University, Faridabad during 04th-05th Feb.,2022",
+    "2nd Position in Order of Merit in Thapar University and Awarded by a Scholarship."
+  ],
+  "talks": [
+    "Certification of appreciation for being keynote speaker at SOLARIES-2024, Ballia, UP on 07th-09th February, 2024.",
+    "Delivered hands on training on HyperMesh (2014) to Engineering graduates at Manav Rachna College of Engineering, Faridabad",
+    "Successfully delivered an Expert Lecture on \"Engineering Graphic with Auto Cad\" at department of Electronic and Computer Science at Govt. Polytechnic for women, Faridabad on February 13, 2019.",
+    "Research Paper Presentation – ICMPC-2024: Presented a research paper titled “Finite Element Analysis and Experimental Investigation in Incremental Sheet Metal Forming of Composite Matrix of Grade-V Titanium” at the 16th International Conference on Material Processing and Characterisation, Nirma University, Ahmedabad (27–29 June 2024).",
+    "Research Paper Presentation – ICAME 2024: Presented “Effect of Process Parameters on Forming Time and Corrosion Resistance in Single Point Incremental Forming of Ti-6Al-4V Alloy” at the 5th International Conference on Advances in Mechanical Engineering (ICAME 2024), SRM Institute of Science and Technology, Tamil Nadu (20–22 March 2024).",
+    "Expert Lecture Recognition – Smart Additive Manufacturing: Appreciated for delivering an expert lecture on “3-D Printing Materials & Composites” during the Faculty Development Programme on “Smart Additive Manufacturing: Technology, Principles and Applications in Industry 4.0”, organised by Panipat Institute of Engineering & Technology (PIET), Samalkha, Haryana (1 February 2025).",
+    "International Research Paper Presentation – 17th ICMPC-2025: Presented the research paper “Optimization of Process Parameters in Single Point Incremental Forming of Ti-6Al-4V Alloy Using the Taguchi Approach” at the 17th International Conference on Materials Processing and Characterization, Curtin University Malaysia (27–29 November 2025)."
+  ],
+  "service": [
+    "Certification of appreciation for outstanding contribution as convener on Quality Concepts-2023 on 21st October, 2023.",
+    "Certification of appreciation for reviewing the research papers for INCOME-2023 on 01st-02nd September, 2023.",
+    "Organizing committee member of the International Conference ICRACI-4.0 organized at Manav Rachna University, Faridabad, from 04th-05th Feb. 2022.",
+    "Certification of appreciation for the contribution as Moderator in International Conference ICRACI-4.0 organized at Manav Rachna University, Faridabad during 04th-05th Feb.,2022",
+    "Member of organizing Committee at the National Conference on Emanations of Sustainable Technologies in Engineering, Science, Management and Education (ESTESME 2017) held at Manav Rachna University, Faridabad (Haryana) on April 01,2017.",
+    "Certificate of Appreciation – Outstanding Contribution as Convener, Organising Committee: Recognised by the Quality Circle Forum of India (QCFI), Delhi Chapter, for organising the 34th Chapter Convention on Quality Concepts-2023 on the theme “Nurture Quality Concepts for a Better Future” at Manav Rachna University, Faridabad (21 October 2023).",
+    "Session Chair – International Conference on Smart and Sustainable Computing Technologies (ICSSCT-2K25): Recognised for serving as Session Chair, organised by the Department of Computer Science & Engineering, Lingaya's Vidyapeeth, Faridabad (18–19 April 2025).",
+    "Certificate of Appreciation – Reviewer, International Conference on Innovations in Technical Textiles (ICITT'25) for Viksit Bharat: Recognised for reviewing contributions, organised by Amity School of Fashion Technology, Amity University Uttar Pradesh (24 March 2025).",
+    "Conference Reviewer – ICICI-2026 (KIET, Ghaziabad) and ICNDSA-2026 (CHRIST University, Delhi NCR) – Recognised for peer-review contributions (April 2026).",
+    "Reviewer & Organising Committee Member – IEEE-associated ICASS-2026: Contributed to peer review and conference organisation for the 1st International Conference on Intelligent Computing and Automation for Sustainable Solutions, Manav Rachna University (12–13 February 2026)",
+    "Conference Reviewer – ICITT'26: Recognised for reviewing contributions to the International Conference on Innovations in Technical Textiles for Viksit Bharat, Amity School of Fashion Technology, Amity University Uttar Pradesh (13 March 2026)"
+  ],
+  "memberships": [
+    "Certified Membership of Centre for Education Growth and Research (CEGR), New Delhi and American Society of Mechanical Engineers (ASME).",
+    "Professional Membership: Associate Member, The Institution of Engineers (India) (IEI), Mechanical Engineering Division (March 2026)."
+  ],
+  "recognitions": [
+    "Certification of appreciation for continued and irrevocable support over the past 10 years towards the growth of Manav Rachna University, on 01st January, 2024.",
+    "Certification of appreciation for the invaluable contribution in progress and success of Manav Rachna University, on 12th Oct.,2022",
+    "Certified \"Designing Outcome Based Education\" mentor of ME Department, Manav Rachna University.",
+    "Certification of appreciation and recognition of extraordinary dedication to continuous learning and remarkable achievement in completing significant number of online courses at various learning platform demonstrating unparalleled commitment to professional excellence at MRU in Feb., 2025.",
+    "Organized industrial talk on “THE INSIGHT HOUR“ for ME-SMA & ROBOTICS AI students on 27th Feb., 2025",
+    "Certificate of Appreciation – HACKMoR 2024: Recognised for outstanding contribution in Stage Coordination during the 36-hour National-Level Hackathon organised by the Institution's Innovation Council and School of Engineering, Manav Rachna University (16–17 October 2024).",
+    "Student Mentorship – Industrial Hackathon 2022: Recognised for motivating and guiding students during the Industrial Hackathon: An Initiative Towards Trillion Dollar Economy, organised at Sharda University, Greater Noida, under the Ministry of Heavy Industries initiative (28 December 2022).",
+    "Certificate of Appreciation – INNOSKILL (2023 & 2025): Recognised for successfully guiding and mentoring student innovation projects during the annual technical fest organised by Manav Rachna Educational Institutions, Faridabad (12–13 April 2023 and 3–4 April 2025)",
+    "Certificate of Appreciation – HACKMoR 2026: Recognised for active and valuable contribution to the 36-hour National-Level Hackathon organised by Manav Rachna University (19–20 February 2026)."
+  ],
+  "certifications": [
+    "Ethics in Engineering Practice – Elite + Gold (91%), IIT Kharagpur (2026).",
+    "Accreditation and Outcome Based Learning – Elite + Silver (82%), IIT Kharagpur (2026).",
+    "Mechatronics – Elite + Silver (80%); Top 5% Performer, IIT Roorkee (2026).",
+    "Computer Integrated Manufacturing – Elite + Silver (76%), IIT Kanpur (2026).",
+    "Work System Design – Elite (78%), IIT Roorkee (2025).",
+    "Manufacturing Automation – Elite (83%), IIT Kanpur (2022).",
+    "Engineering Metrology – Elite (82%), IIT Kanpur (2018).",
+    "Mechanics of Machining – Successfully Completed, IIT Guwahati (2018).",
+    "Analysis and Modeling of Welding – Successfully Completed, IIT Madras (2018)."
+  ],
+  "programmes": [
+    "Attended and successfully completed the SAP Procurement course TSCM 50 AND TSCM 52 via SAP Education's site License Program.",
+    "Attended and successfully completed the DELCAM VMC Programming course via RVM CAD Centre Faridabad.",
+    "Successfully completed the ABAQUS FEM: All You Need (A to Z) via Udemy on Dec.18,2020.",
+    "Successfully completed the Adhesive Joints and Composite Material Abaqus Tutorial via Udemy on Dec.18, 2020.",
+    "Successfully completed the online course on \"HyperMesh 2017 Intermediate Examination\" conducted by Altair University and certificate awarded on May 05, 2020.",
+    "Successfully completed the online course on \"Solid Thinking Inspire Cast (2019) Advanced Examination\" conducted by Altair University and certificate awarded on April 28, 2020.",
+    "Successfully completed the online course on \"Non-Linear Analysis with OptiStruct Advanced Examination\" conducted by Altair University and certificate awarded on May 11, 2020.",
+    "Successfully completed the online course on \"Thermal Analysis with Optistruct Intermediate Examination\" conducted by Altair University and certificate awarded on May 07, 2020.",
+    "Received the certificate of Accomplishment for completion the online course on \"How to become an Online Teacher\" held at Amity University, Noida on May 24, 2020.",
+    "Successfully completed the online course on \"Six Sigma Advanced Define and Measure\" Phases an online non-credit course authorized by University System of Georgia and offered through Coursera.",
+    "Successfully completed the online course on \"Six Sigma Principles\" Phases an online non-credit course authorized by University System of Georgia and offered through Coursera.",
+    "Successfully completed the online course on \"Six Sigma and the Organization (Advanced)\" Phases an online non-credit course authorized by University System of Georgia and offered through Coursera.",
+    "Successfully completed the online course on \"Fundamental of Management\" Phases an online non-credit course authorized by University of California, Irvine (USA) and offered through Coursera.",
+    "Successfully completed the online course on \"Initiating and Planning Projects\" Phases an online non-credit course authorized by University of California, Irvine (USA) and offered through Coursera",
+    "Successfully completed the online course on \"Advanced Manufacturing Process Analysis\" Phases an online non-credit course authorized by University of Buffalo and the State University of New York (USA) and offered through Coursera",
+    "Successfully completed the online course on \"CAM and Design Manufacturing for Mechanical Engineers with Autodesk Fusion 360\" Phases an online non-credit course authorized by Auto Desk and offered through Coursera",
+    "Successfully completed the online course on \"Intro to Digital Manufacturing with Autodesk Fusion 360\" Phases an online non-credit course authorized by Auto Desk and offered through Coursera",
+    "Successfully completed the online course on \"Introduction to Mechanical Engineering Design and Manufacturing with Fusion 360\" Phases an online non-credit course authorized by Auto Desk and offered through Coursera",
+    "Successfully completed the online course on \"Digital Manufacturing & Design\" Phases an online non-credit course authorized by University of Buffalo and the State University of New York (USA) and offered through Coursera",
+    "Attended short term training Program on \"Advanced Robotics: Design, Planning and control\" at Mechanical Engineering department, Thapar University, Patiala, Punjab, India, held during March 21-23, 2013",
+    "Attended & Participated in the AICTE sponsored two-weeks Faculty Development Program on \"Solar Radiation: Green options for Energy\" conducted by Mechanical Engineering department, Manav Rachna University, Faridabad held during May 11-23, 2013",
+    "Successfully completed in the AICTE sponsored one-weeks Faculty Development Program on \"Research Methodology\" conducted by Centre for Education Growth and Research (CEGR), New Delhi and certificate awarded on September 22, 2017.",
+    "Successfully completed in the AICTE & ATAL Academy sponsored one-weeks online Faculty Development Program on \"3D Printing & Design\" conducted by University Visvesvaraya College of Engineering held during October 05-09, 2020.",
+    "Successfully completed in the AICTE & ATAL Academy sponsored one-weeks online Faculty Development Program on \"Robotics\" conducted by Government Polytechnic, Harapanahalli. held during august 24-28, 2020.",
+    "Successfully completed in one-weeks online Faculty Development Program on \"Emerging Technology in Robotics\" coordinated by Malla Reddy Engineering College hosted on skilltohire.com. held during May 26-31, 2020.",
+    "Successfully completed in the three days Skill Development Program on \"Renewable Energy Sources & 500 MW Thermal Power Plant Simulator\" conducted by National Power Training Institute, Faridabad from March 27-29, 2017.",
+    "Certificate of Appreciation in valuable contribution to the three days' workshop on \"Introduction to Internal Combustion Engines\" organized by department of Mechanical Engineering, Manav Rachna University, Faridabad during June 18-20, 2018.",
+    "Certificate of Appreciation in valuable contribution to the three days' workshop on \"Introduction to Internal Combustion Engines\" organized by department of Mechanical Engineering, Manav Rachna University, Faridabad during June 04-06, 2018.",
+    "Successfully participated in the five days Skill Development Program on \"Advanced Trends in Mechanical Engineering\" conducted by K.R. Mangalam University, Gurugram from July 23-27, 2018.",
+    "Successfully participated in the five days faculty Development Program on \"How to make the Teaching Learning Process Effective\" conducted by Faculty of Media studies and Humanities, MRIIRS, Faridabad from June 25-29, 2018.",
+    "Successfully completed a one-week Train the trainer Program on \"Daikin Product (Covering, Principle of Air conditioning & Electrical components, Product knowledge, Installation Basics, Routine Service, Inverter Air Conditioners, R-32 Refrigerant, Fault finding & troubleshooting)\" at ACDC Training centre, Neemrana Factory from May 07-11, 2018.",
+    "Participated and sponsored by AICTE and NITTTR Chandigarh organized short term course on \"Human Engineering in Design through ICT\" conducted by Mechanical Engineering department, MRU, Faridabad from Sept. 10-14, 2018.",
+    "Participated and sponsored by AICTE and NITTTR Chandigarh organized short term course on \"Self-configured Wireless sensor Network through ICT\" conducted by ECE department, MRU, Faridabad from July 30- Aug.03, 2018.",
+    "Participated and sponsored by AICTE and NITTTR Chandigarh organized short term course on \"CMOS Analog Design through ICT\" conducted by ECE department, MRU, Faridabad from Feb. 04- 08, 2019.",
+    "Participated and sponsored by AICTE and NITTTR Chandigarh organized short term course on \"Optimization using MATLAB through ICT\" conducted by ME department, MRU, Faridabad from Aug. 27-31, 2018.",
+    "Participated in online AICTE recognized faculty development programme on \"Advances in Manufacturing\" organized by ME department, NITTTR, Chandigarh from Sep. 07-11, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"CAD/CAM and Rapid Prototyping Technologies (CAD/CAM & RPT)\" organized by ME department, NITTTR, Chandigarh from July 27-31, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Computer Integrated Manufacturing & CNC (CIM/CNC)\" organized by ME department, NITTTR, Chandigarh from May 25-29, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Engineering Optimization\" organized by ME department, NITTTR, Chandigarh from July 13-17, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Materials Processing and Optimization\" organized by ME department, NITTTR, Chandigarh from July 06-10, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Modeling and Simulation using MATLAB\" organized by ME department, NITTTR, Chandigarh from May 18-22, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"NBA Accreditation of Engineering Programs\" organized by ME department, NITTTR, Chandigarh from May 11-15, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Refresher Course in Mechanical Engineering\" organized by ME department, NITTTR, Chandigarh from August 10-21, 2020.",
+    "Participated in online faculty development programme on \"Green Energy Technologies: Need of Future\" organized by NIT, Srinagar from August 10-14, 2020.",
+    "Participated in online STTP on \"Application of optimization Techniques in Mechanical Engineering Research-AOTMER\" conducted by Vitarka Projects from August 07-11, 2020.",
+    "Participated in one-week online FDP on \"Advanced Functional Materials\" conducted by PIET, Samalkha from June 25-30, 2020.",
+    "Participated in online faculty development programme on \"Innovative Teaching Learning Practice for 21st Century learning\" organized by MRU, Faridabad from Aug 28-Oct 03, 2020",
+    "Participated online AICTE recognized faculty development programme on \"Nanotechnology and Functional Materials (NTFM-Phase-III)\" conducted by SV College of Engineering, Tirupati, Andhra Pradesh from Sept. 14-19, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Recent Trends in Industrial Automation\" conducted by MRIIRS, Faridabad from Aug. 31-Sept. 05, 2020.",
+    "Participated in online faculty development programme on \"Role of Materials and Processing in Additive Manufacturing: 3D Printing to Industry-2020\", conducted by GLA University, Mathura from July 19-24, 2020.",
+    "Participated in online faculty development programme on \"Design e-course with Canvas-LMS for 21st century learner\" organized by MRU, Faridabad from Aug 27-Oct 01, 2022.",
+    "Participated in online faculty development programme on \"Finite Element Methods\", conducted by Ajay Kumar Garg Engineering college, Ghaziabad from Nov. 23-27, 2020.",
+    "Participated in online faculty development programme on \"Emerging Technologies in Robotics\", conducted by Malla Reddy Engineering college, Telangana from May 26-30, 2020.",
+    "Participated in online faculty development programme on \"Renewable & Sustainable Energy Conversion System\", conducted by MRU, Faridabad from June 15-20, 2020.",
+    "Participated in online AICTE recognized faculty development programme on \"Finite Element Analysis Using Ansys-2\", conducted by ABES College, Ghaziabad from October 19-24, 2020.",
+    "Participated in online faculty development programme on \"Advances in Materials & Machining Process for Recent Industrial Application\", conducted by VSSUT, Burla from Sept. 07-11, 2020 under the sponsorship of TEQUIP-III, Govt. of India.",
+    "Participated in online AICTE sponsored STTP on \"Recent Advances in Micro Electro Mechanical Systems (MEMS), Mechatronics and Their Applications for Future Challenges\", conducted by Mahatma Gandhi Institute of Technology, Hyderabad from Sept. 21-26, 2020",
+    "Participated in online AICTE ISHRAE Refresher course on \"Refrigeration and Air Conditioning\", conducted by MRIIRS, Faridabad from March 02-06, 2020",
+    "Participated in online AICTE recognized faculty development programme on \"Inculcating Universal Human Values in Technical Education\" organized by AICTE, New Delhi from Sept. 20-24, 2021.",
+    "Participated in expert lecture on \"Project Based Learning\", conducted by MRU, Faridabad on February 19, 2022.",
+    "Participated in online AICTE recognized faculty development programme on \"VLSI Physical Design\" organized by ECE department, NITTTR, Chandigarh from May 09-13, 2022.",
+    "Participated in online AICTE recognized faculty development programme on \"Industry oriented STC on VLSI Design Tools\" organized by ECE department, NITTTR, Chandigarh from March 21-25, 2022.",
+    "Participated and sponsored by AICTE and NITTTR Chandigarh recognized faculty development programme on \"Challenges and opportunities in VLSI Design\" conducted by ECE department, MRU, Faridabad from July 25-29, 2022",
+    "Participated in online AICTE recognized faculty development programme on \"Research Scope in Electric Vehicles (In collaboration with ANSYS)\" organized by EE department, NITTTR, Chandigarh from Dec. 05-09, 2022.",
+    "Participated in self-financed hybrid mode faculty development programme on \"Modern Manufacturing in Industry 4.0 (MMI-2023)\" organized by ME department, National Institute of Technology Delhi, India, held during February 07th-12th, 2023.",
+    "Participated in online AICTE recognized faculty development programme on \"Inculcating Universal Human Values-II in Technical Education\" organized by AICTE, New Delhi from April. 10-15, 2023.",
+    "Participated in online AICTE recognized faculty development programme on \"Scilab Programming for Beginners \" organized by ECE department, NITTTR, Chandigarh from July 24-28, 2023.",
+    "Participated in online AICTE recognized faculty development programme on \" Sustainable Development Goals: Challenges and Opportunities \" organized by Electrical Engineering department, NITTTR, Chandigarh from August 21-25, 2023.",
+    "Participated in online AICTE recognized faculty development programme on \" Managing Your Ego and Emotions at Work Place \" organized by Education and Educational Management Department, NITTTR, Chandigarh from September 11-15, 2023.",
+    "Participated in online AICTE recognized faculty development programme on \"Effective Curriculum Design and Evaluation \" organized by Curriculum Development Centre Department, NITTTR, Chandigarh from March 18-22, 2024",
+    "Participated in online AICTE recognized faculty development programme on \"Additive Manufacturing for Bio-medical Applications \" organized by Mechanical Engineering Department, NITTTR, Chandigarh from April 22-26, 2024",
+    "GNSS Resiliency in 5G and Emerging Communication Ecosystems – Jointly organised by Pandit Deendayal Energy University, Gandhinagar, and Electronics and ICT Academy (Phase II), PDPM IIITDM, Jabalpur (8–15 September 2026; 40 hours).",
+    "Innovation Ambassador Training – Foundation, Advanced and Reskilling Levels (53 sessions; 81 contact hours), organised by MoE's Innovation Cell and AICTE under the Institution's Innovation Council (IIC), 2024–25.",
+    "Certification of Participation in “TEDxMRU\" organized by IIC, MRU, Faridabad on Jan.29, 2025",
+    "Teaching ECE Lab Subjects Using Free Simulators – Participated in an AICTE-recognised Faculty Development Programme organised by the Department of Electronics and Communication Engineering, Manav Rachna University, in association with NITTTR, Chandigarh (3–7 March 2025; One week).",
+    "Curriculum Framework as per NEP-2020 – Actively participated in a workshop organised by the Quality Assurance and Accreditation Cell and NEP Committee, Manav Rachna University, Faridabad (31 August 2024).",
+    "Engineering Optimization with MATLAB – AICTE-recognised Faculty Development Programme organised by NITTTR, Chandigarh, conducted by the Applied Science Department, Manav Rachna University (21–25 October 2024)",
+    "5G and Beyond: Practical Approaches to Next-Gen Wireless Communication – Successfully completed an AICTE Training and Learning (ATAL) Academy Faculty Development Programme, organised by AICTE at Manav Rachna University, Faridabad (7–12 July 2025)",
+    "Advanced Manufacturing for Industry 4.0: Integrating Additive Technologies and Sustainable Practices – Successfully completed an AICTE-ATAL Academy Faculty Development Programme, organised at United College of Engineering & Research (15–22 November 2025)",
+    "Pneumatic, Hydraulic and PLC System – Participated in a five-day online Faculty Development Programme organised by the Department of Mechanical Engineering, Manav Rachna University, sponsored by Janatics Pvt. Ltd. (5–9 November 2022)",
+    "CNC Turning Machining with CAM Proficiency – Successfully completed professional training at RVM CAD, Faridabad (June 2024); awarded Grade A+. RVM CAD is an approved training partner of the National Skill Development Corporation (NSDC)",
+    "Attended Seminar on \"Advanced Manufacturing Process\" held on March 16, 2012 at Thapar University, Patiala.",
+    "Attended Seminar on \"Emerging Trends in Welding Technology and welding Education\" held on Aug.09, 2019 at School of Engineering, JNU, New Delhi.",
+    "Received the certification of coordination in the workshop on \"Product Design\" at Manav Rachna University on September 06, 2019.",
+    "Received the certification of coordination in the two-day workshop on \"Scientific writing using LaTeX\" at Manav Rachna University on Jan. 17-18, 2020.",
+    "Industry-Academia Workshop on \"Operation and maintenance of Rotary Equipment (Pumps, Compressors and Turbines)\" conducted by Petroleum Federation of India and LKMT in association with HMEL during March 20-21, 2014 at HMEL, Bathinda Refinery, Punjab.",
+    "Certification of Membership of Institution's Innovation Council under the aegis of MHRD's innovation cell at Manav Rachna University, Faridabad for the academic year 2018-19.",
+    "Received the certificate of participation on the occasion of internship day, held on August 25, 2018 for their relentless efforts in promoting the culture of internships among their students",
+    "Received the certificate of appreciation of valuable contribution to the six days Mechanical workshop in \"First Year Induction Program\" organized by Manav Rachna University, Faridabad from July 16 to July 21,2018.",
+    "Participated to build capability in \"MATLAB and Simulink\" through a workshop held on Feb., 24-25,2012 at Thapar University, Patiala.",
+    "Participated to \"A Practical Introduction to MATLAB\" through a workshop held on Jan. 21,2017 at Manav Rachna University, Faridabad.",
+    "Participated to \"Basics of MATLAB\" through a workshop held at Manav Rachna University, Faridabad from April 02-04, 2019.",
+    "Participated in the National Seminar on \"Climate Change & Disaster Management\" held at Manav Rachna campus, Faridabad on June 18, 2016.",
+    "Certification of Participation in awareness program on Prime Minister's scheme ZED (Zero defect and zero effect manufacturing), by MSME-DI Delhi held at Manav Rachna University Faridabad on Nov.08, 2016.",
+    "Certification of Participation after attended the workshop on \"Trends in SMAW & GMAW\" held at IIT, Delhi on Aug.26-27, 2016.",
+    "Certification of Participation after attended one day workshop on \"Hands-on Training and Servicing of the Profile Projector\" held at MRU, Faridabad on Feb.20, 2016.",
+    "Certification of Participation after attended one day workshop on \"3D Printing\" held at MRU, Faridabad on Feb.18, 2017.",
+    "Certificate of Excellence for contribution as an organizer in the successful completion of workshop on \"3D Printing\" held at MRU, Faridabad on Feb.18, 2017.",
+    "Certification of Participation after attended one day workshop on \"Technology of I-Pod\" organized by Internal quality Assurance cell, MRU, Faridabad on Feb.17, 2018.",
+    "Successfully completed the online course on \"Advanced Series\" of the web of Science Training & certification Program organized by Clarivate on Oct 01, 2020.",
+    "Successfully completed the online course on \"Basic Series\" of the web of Science Training & certification Program organized by Clarivate on Sept. 01, 2020.",
+    "Successfully completed the online course on \"Basic Series\" of the web of Science Training & certification Program organized by Clarivate on Sept. 07, 2020.",
+    "Successfully attended One day webinar on \"Climate Change: Threat to piece…What lessons from COVID-19 Pandemic\" organized by Manav Rachna University, Faridabad, on May 29, 2020.",
+    "Successfully attended One day webinar on \"Four Pillars of Education\" organized by Manav Rachna University, Faridabad on May 20, 2020.",
+    "Successfully attended One day webinar on \"Organization & Management of NSS Activities in Post Pandemic World\" organized by NSS Cell, Govt. of Maharashtra on June 06, 2020.",
+    "Successfully attended one-day webinar on \"Balancing Self, Family and Profession by BK sister Shivani\" organized by Manav Rachna University, Faridabad on June 27, 2020.",
+    "Successfully participated in India Spark Live Talk Show on \"Future of Jobs and Internships-Industry & Academic Partnership\" organized by Govt. of India on July 04, 2020.",
+    "Successfully participated in India Spark Live Talk Show on \"Future of Jobs in Emerging Technologies\" organized by Govt. of India on June 06, 2020",
+    "Successfully participated in India Spark Live Talk Show on \"Global Online Learning Platforms & future of jobs\" organized by India Spark on June 27, 2020",
+    "Successfully participated in India Spark Live Talk Show on \"Industry 4.0-Future of Online Learning Platforms and jobs\" organized by India Spark on July 11, 2020",
+    "Successfully attended one day webinar on \"Altair’s Simulation-Driven Design Approach” organized by Altair, India on June 29, 2020.",
+    "Successfully attended One day webinar on “New and Emerging Technologies in the Automotive Industry” organized by Manav Rachna University, Faridabad on June 04, 2020.",
+    "Successfully attended two-day webinar on “Challenges of sustainable development: an inclusive approach with special reference to COVID ERA” organized by Govt. PG College Ujjain on June 05-06, 2020.",
+    "Received the certificate of Participation in the Webinar on “Online Education and Assessment” his webinar was addressed by Prof. K. K. Aggarwal, Chairman, National Board of Accreditation organized by CEGR, New Delhi on May 19, 2020.",
+    "Received the certificate of Participation in the Webinar on “National Webinar on Intellectual Property Rights and Patenting” organized by IPR Club, Yadavindra college, Punjabi University, Talwandi Sabo on May 23, 2020",
+    "Successfully attended One day webinar on “Employability Post COVID Era: Expectation of Industry Vs Education System’s preparedness” organized by ASSOCHAM India on July 11, 2020.",
+    "Successfully attended webinar on “Future ready University in 90 Days” organized by International Business Team, LITHAN on May 28, 2020",
+    "Successfully attended one day MHRD’S Innovation Cell on “Leadership Talk” organized by MHRD, Govt. of India on June 13,2020.",
+    "Successfully attended one day MHRD’S Innovation Cell on “Leadership Talk” organized by MHRD, Govt. of India on June 20,2020.",
+    "Successfully attended one day MHRD’S Innovation Cell on “Leadership Talk” organized by MHRD, Govt. of India on June 27,2020.",
+    "Successfully attended one day MHRD’S Innovation Cell on “Leadership Talk” organized by MHRD, Govt. of India on June 06,2020.",
+    "Successfully attended one day MHRD’S Innovation Cell on “India’s First Leadership Talk” organized by MHRD, Govt. of India on July 11,2020.",
+    "Successfully attended one day MHRD’S Innovation Cell on “Leadership Talk” organized by MHRD, Govt. of India on May 02,2020.",
+    "Successfully attended One day webinar on “Bringing Butterflies Home” organized by Manav Rachna University, Faridabad on July 15, 2020.",
+    "Successfully attended webinar on “Design of Experiment” organized by NIT Warangal, Telengana on June 06, 2020.",
+    "Successfully attended webinar on “Micro-EDM Process and its industrial application” organized by FET, MRIIRS on September 17, 2020.",
+    "Successfully attended One day webinar on “Biological Disaster Management-Post COVID-19” organized by Manav Rachna University, Faridabad on June13, 2020.",
+    "Successfully attended One day workshop on “Science and Spirituality in Daily Life” organized by Manav Rachna University, Faridabad on September 15, 2020.",
+    "Successfully attended One day workshop on “Shakespeare: Indianization in Literature and Culture” organized by MRIIRS, Faridabad on June 06, 2020.",
+    "Successfully attended One day Symposium on “Integration of Research Academia and Industrial Practices towards Manufacturing Excellence” organized by MRIIRS, Faridabad on February 25, 2020.",
+    "Successfully completed the online course on \" In the Shop: Manufacturing\" on Linkedin Learning on Nov. 28, 2022.",
+    "E-Tools for Research: Hands-on Practice – Centre for Research, Alliance University, Bengaluru, India (17 March 2026; One-day online workshop)",
+    "The Role of Language in Teaching Chemistry – Participated in a workshop organised by the Commission for Scientific and Technical Terminology, Ministry of Education, Government of India, at Manav Rachna University, Faridabad (23–24 January 2025).",
+    "EON-XR Educator Training – Successfully completed a two-day educator training programme organised by EON Reality, NSDC and Manav Rachna Educational Institutions, Faridabad (30–31 January 2025)."
+  ],
+  "leadership": [
+    "NBA Accreditation & OBE: Coordination of NBA accreditation activities and implementation of Outcome-Based Education (OBE) in Mechanical Engineering.",
+    "NAAC & Quality Assurance: Member of NAAC Criterion 7, contributing to institutional quality assurance and accreditation initiatives.",
+    "Academic Governance: Member, Board of Studies, Department of Mechanical Engineering; contribution to curriculum development and academic planning.",
+    "Admissions Leadership: Admission Sector Head, Department of Robotics & Artificial Intelligence (R&AI).",
+    "Student Mentorship: Mentor for B.Tech. Mechanical Engineering – Smart Manufacturing & Automation (2023–27) and B.Tech. Robotics & Artificial Intelligence (2025–29).",
+    "Centre of Excellence Coordination: Coordination of Daikin Centre of Excellence in collaboration with Daikin.",
+    "Industry–Academia Coordination: Coordinator for Trans Neuron Technologies Ltd. – Industrial Automation Certification Programme.",
+    "Curriculum & Programme Development: Academic planning and curriculum development in Mechanical Engineering, Robotics and Artificial Intelligence.",
+    "Academic Events & Outreach: Organization and coordination of conferences, workshops, FDPs, industrial training and industry–academia programmes.",
+    "Admissions & Social Media Promotion: Coordination of departmental social media promotions, digital outreach and admission-related promotional activities for academic programmes."
+  ],
+  "courses": [
+    "Manufacturing Process",
+    "Refrigeration & Air Conditioning",
+    "Applied Thermodynamics",
+    "Heat Transfer",
+    "Engineering Graphics & Drawing",
+    "Fluid Mechanics",
+    "Welding & Applied Process",
+    "Metal Forming Analysis",
+    "Modern Manufacturing Process"
+  ],
+  "guidance": {
+    "pg": 5,
+    "ug": 10,
+    "topics": [
+      "Experimental investigation of Stainless-steel plate by GTAW using Taguchi approach. (Awarded)",
+      "Effect of process parameters on the Mechanical Properties using MIG welding (Awarded)",
+      "An experimental investigation on welding aspects of stainless steel (SS202 & SS316) during GTAW (Awarded)",
+      "Wear Behaviour of Aluminium Al 7075 composite reinforced with SiC, Red Mud, and Al2O3 (Awarded)",
+      "Optimization of Cutting Parameters for Surface Roughness during Turning Operation of Alloy Steel EN 24\" (Awarded)"
+    ]
+  },
+  "theses": [
+    "Ph.D. thesis: Finite Element Analysis and Experimental Study of Single Point Incremental Forming of Ti-6Al-4V for Biomedical Sector",
+    "M.Tech thesis: Effect of Process Parameters on Weld Joint Quality during Submerged Arc welding of HSLA Steel (Sponsored by DRDO)",
+    "B.Tech project: Wind Energy Harvester at Road Dividers/ Highways"
+  ],
+  "skills": [
+    "DELCAM CNC Programming",
+    "Auto cad",
+    "MS office",
+    "PRO/Engineer 3.0",
+    "CATIA",
+    "MINITAB",
+    "Ansys (Thermal/Statics)",
+    "Hyper Mesh",
+    "Abaqus",
+    "MATLAB",
+    "SAP (MM) Module"
+  ]
+}
