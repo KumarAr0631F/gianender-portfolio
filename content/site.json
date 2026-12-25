@@ -1,7 +1,7 @@
 {
   "collegeName": "Manav Rachna University",
   "tagline": "",
-  "siteUrl": "[WEBSITE URL]",
+  "siteUrl": "https://gianender-portfolio.vercel.app/",
   "logo": "",
   "contactEmail": "gianender@mru.edu.in",
   "departments": [{ "id": "robotics-ai", "name": "Department of Interdisciplinary Engineering (Robotics & Artificial Intelligence)" }]
