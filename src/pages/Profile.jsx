@@ -197,7 +197,7 @@ export default function Profile() {
     { value: chapters, suffix: '', label: 'Book Chapters' },
     { value: 10, suffix: '+', label: 'NPTEL Certifications' },
     { value: p.awards.length, suffix: '', label: 'Awards' },
-    { value: 75, suffix: '+', label: 'FDPs & Certification Programmes' },
+    { value: 100, suffix: '+', label: 'FDPs & Certification Programmes' },
     { value: p.guidance.pg + p.guidance.ug, suffix: '+', label: 'PG & UG Students Guided' },
   ];
   const leadershipItems = (p.leadership || []).map((item) => {
